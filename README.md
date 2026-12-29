@@ -29,7 +29,7 @@ i'm a sophomore at fulton science academy, and i take math and cs at georgia tec
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/open-source-dark.svg"><img src="assets/open-source-light.svg" height="38" alt="open source"></picture>
 
-- contributor to [**hermes official plugins**](https://github.com/NousResearch/hermes-official-plugins) by nous research. [my fix](https://github.com/NousResearch/hermes-official-plugins/commit/727d923d5) for the mobile app connector shipped in 2.0.5
+- contributor to [**hermes official plugins**](https://github.com/NousResearch/hermes-official-plugins) by nous research. fixes shipped in [mobile app connector 2.0.5](https://github.com/NousResearch/hermes-official-plugins/commit/727d923d5) and [langfuse 2.2.0](https://github.com/NousResearch/hermes-official-plugins/commit/e62eece)
 - working on stuff for **MIT NANDA**, mainly [**nandatown**](https://github.com/projnanda/nandatown), a test track for ai agents that talk to each other
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/papers-dark.svg"><img src="assets/papers-light.svg" height="38" alt="papers"></picture>
@@ -38,9 +38,9 @@ first author on all three, at neurips 2026 workshops.
 
 - **GEML**: does rewriting math with a single operator help models reason about it? not really, and the expression trees get 41× bigger. [paper](https://gensahilsingh.vercel.app/papers/geml-paper.pdf) · [code](https://github.com/saidlaboratory/GEML)
 - **MineOcclude**: does a world model still know where a minecraft block is once it's hidden? its error goes from about 0.1 blocks to 1.6. [paper](https://gensahilsingh.vercel.app/papers/mineocclude-paper.pdf) · [code](https://github.com/atharv-santosh/MineOcclude)
-- **MIG-PINO**: reading the timing of a heartbeat from simulated magnetic sensors. [paper](https://gensahilsingh.vercel.app/papers/mig-pino-paper.pdf) · [code](https://github.com/sahilsinghthefirst/cardiac-neural-operators)
+- **MIG-PINO**: reading the timing of a heartbeat from simulated magnetic sensors. [paper](https://gensahilsingh.vercel.app/papers/mig-pino-paper.pdf) · [code](https://github.com/s8ncc/cardiac-neural-operators)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/made-for-fun-dark.svg"><img src="assets/made-for-fun-light.svg" height="38" alt="made for fun"></picture>
 
-- [FieldLab](https://github.com/sahilsinghthefirst/ftc-game), a browser game where you build a robot and then drive it
-- [penguin-pathing](https://github.com/sahilsinghthefirst/penguin-pathing), my fork of Pedro Pathing for ftc robots
+- [FieldLab](https://github.com/s8ncc/ftc-game), a browser game where you build a robot and then drive it
+- [penguin-pathing](https://github.com/s8ncc/penguin-pathing), my fork of Pedro Pathing for ftc robots
