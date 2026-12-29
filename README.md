@@ -29,7 +29,7 @@ i'm a sophomore at fulton science academy, and i take math and cs at georgia tec
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/open-source-dark.svg"><img src="assets/open-source-light.svg" height="38" alt="open source"></picture>
 
-- contributor to [**hermes official plugins**](https://github.com/NousResearch/hermes-official-plugins) by nous research. fixes shipped in [mobile app connector 2.0.5](https://github.com/NousResearch/hermes-official-plugins/commit/727d923d5) and [langfuse 2.2.0](https://github.com/NousResearch/hermes-official-plugins/commit/e62eece)
+- contributor to [**hermes official plugins**](https://github.com/NousResearch/hermes-official-plugins) by nous research. fixes shipped in [mobile app connector 2.0.5](https://github.com/NousResearch/hermes-official-plugins/commit/727d923d5), [langfuse 2.2.0](https://github.com/NousResearch/hermes-official-plugins/commit/e62eece), and [teams pipeline 0.2.6](https://github.com/NousResearch/hermes-official-plugins/commit/4fd6678)
 - working on stuff for **MIT NANDA**, mainly [**nandatown**](https://github.com/projnanda/nandatown), a test track for ai agents that talk to each other
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/papers-dark.svg"><img src="assets/papers-light.svg" height="38" alt="papers"></picture>
