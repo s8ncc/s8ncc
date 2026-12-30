@@ -1,6 +1,6 @@
 <p align="center">
   <picture>
-    <img src="assets/desk-dark.svg" width="100%" alt="hey, i'm sahil. ml, robots, and one satellite. A white cat with a red streak and red headphones sits at a desk on a rainy evening, next to a model cubesat, watching a bot match on the monitor.">
+    <img src="assets/desk-dark.svg" width="100%" alt="hey, i'm sahil. ml, robots, and one satellite. A desk by a window on a rainy evening, with a model cubesat and a bot match on the monitor.">
   </picture>
 </p>
 
